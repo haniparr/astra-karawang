@@ -1,7 +1,7 @@
 // ===== Konfigurasi (Sesuai Data PIC & Onboarding Astra Isuzu Karawang) =====
 const CONFIG = {
   picName: "Gelar Dwi Pramudita",
-  picTitle: "Sales Consultant • Astra Isuzu Karawang",
+  picTitle: "Business Consultant • Astra Isuzu Karawang",
   dealerName: "Dealer Astra Isuzu Karawang",
   dealerSubtitle: "Dealer Isuzu Terbesar se-Jabodetabek (Member of ASTRA)",
   waNumber: "6285711593336",
@@ -270,7 +270,7 @@ const FAQS = [
   },
   {
     q: "Bagaimana cara mendapatkan e-Katalog dan Pricelist resmi?",
-    a: 'Anda dapat mengunduh langsung melalui tombol "Download E-Katalog (PDF)" di website ini atau menghubungi PIC Gelar Dwi Pramudita via WhatsApp 0857-1159-3336 untuk mendapatkan pricelist dan perhitungan simulasi kredit terbaru.',
+    a: 'Anda dapat mengunduh langsung melalui tombol "Download E-Katalog (PDF)" di website ini atau menghubungi Business Consultant Gelar Dwi Pramudita via WhatsApp 0857-1159-3336 untuk mendapatkan pricelist dan perhitungan simulasi kredit terbaru.',
   },
   {
     q: "Apa itu Astra Isuzu Membership?",
